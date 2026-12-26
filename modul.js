@@ -1,5 +1,5 @@
 const F={
- warga:[['nama'],['nik'],['no_kk'],['tgl_lahir','date'],['jk',['L','P']],['rt_rw'],['status_kawin',['Belum Kawin','Kawin','Cerai Hidup','Cerai Mati']],['pekerjaan'],['status_domisili',['Tetap','Kontrak','Pindah']],['wafat_tgl','date']],
+ warga:[['nama'],['nik'],['no_kk'],['tgl_lahir','date'],['jk',['L','P']],['rt_rw'],['status_kawin',['Belum Kawin','Kawin','Cerai Hidup','Cerai Mati']],['pekerjaan'],['status_domisili',['Tetap','Kontrak','Pindah']]],
  kegiatan:[['judul'],['kategori'],['tanggal','date'],['lokasi'],['rt_rw'],['penanggung_jawab'],['ringkasan'],['link_foto','url'],['status',['Rencana','Berjalan','Selesai','Batal']]],
  kas:[['tanggal','date'],['jenis',['Masuk','Keluar']],['kategori'],['nominal','number'],['keterangan'],['bukti_url','url']],
  surat:[['warga_ref',[]],['jenis_surat',['Domisili','SKTM','Usaha','Lainnya']],['keperluan']],
