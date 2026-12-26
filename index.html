@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SI-SAWAH</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<form id="login" class="box card"><h1>SI-SAWAH</h1><p>Sistem Informasi Dusun Kampung Sawah</p>
+<label>Username<input name="u" autocomplete="username" required></label><label>Sandi<input name="p" type="password" autocomplete="current-password" required></label><button>Masuk</button></form>
+<div id="app" hidden>
+<header><button id="burger" aria-label="Buka menu">☰</button><div><h1>SI-SAWAH</h1><small>Kampung Sawah</small></div><b>Guyub, Tertib, Transparan</b><span id="who"></span></header>
+<nav id="menu"></nav>
+<main>
+<section id="Dashboard"><div class="banner"><h2>SI-SAWAH</h2><p>Data Warga Terpadu · Administrasi Cepat · Keuangan Transparan</p></div>
+<div id="stats"></div><div class="grid"><div class="card"><h3>Komposisi Usia</h3><canvas id="cUsia"></canvas></div><div class="card"><h3>Warga per RT</h3><canvas id="cRt"></canvas></div></div></section>
+<section id="Warga" hidden><div class="card"><h3>Data Warga &amp; KK</h3><input id="cari" placeholder="Cari nama atau RT" aria-label="Cari warga"><div id="list"></div></div>
+<form id="tambah" class="card"><h3>Tambah Warga</h3><div class="grid">
+<label>NIK<input name="nik" inputmode="numeric" pattern="\d{16}" required></label><label>No. KK<input name="no_kk" inputmode="numeric" pattern="\d{16}" required></label>
+<label>Nama<input name="nama" required></label><label>Tanggal lahir<input type="date" name="tgl_lahir" required></label>
+<label>Jenis kelamin<select name="jk"><option>L</option><option>P</option></select></label><label>RT<input name="rt_rw" placeholder="RT 01" required></label>
+<label>Status kawin<select name="status_kawin"><option>Belum Kawin</option><option>Kawin</option><option>Cerai Hidup</option><option>Cerai Mati</option></select></label><label>Pekerjaan<input name="pekerjaan"></label></div><button>Simpan</button></form></section>
+<section id="Lain" hidden><div class="card"><h3 id="judul"></h3><p>Modul ini dibangun pada tahap berikutnya.</p></div></section>
+</main></div>
+<div id="toast" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="config.js"></script><script src="app.js"></script></body></html>
